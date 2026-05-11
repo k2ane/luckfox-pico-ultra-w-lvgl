@@ -16,7 +16,7 @@
 
 ```bash
 cd ~
-git clone https://github.com/k2ane/luckfox-pico-ultra-w-lvgl.git --recursive
+git clone --recurse-submodules https://github.com/k2ane/luckfox-pico-ultra-w-lvgl.git
 cd ./luckfox-pico-ultra-w-lvgl
 ```
 
