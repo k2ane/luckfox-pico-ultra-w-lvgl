@@ -20,7 +20,7 @@ git clone --recurse-submodules https://github.com/k2ane/luckfox-pico-ultra-w-lvg
 cd ./luckfox-pico-ultra-w-lvgl
 ```
 
-### 安装依赖环境
+### 安装依赖
 
 ```bash
 sudo apt update
